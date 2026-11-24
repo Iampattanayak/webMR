@@ -1,0 +1,125 @@
+slides 20
+
+=== SLIDE 1 ===
+MAMA Robotics Future Skills Learning System (MRFSLS)
+MAMA Robotics
+Intelligence in Motion
+Presented by
+NH-34, Mangalbari, Malda, W.B, Pin-732142
+Preparing Students for the Age of AI, Robotics & Innovation
+
+=== SLIDE 2 ===
+1
+Why Future Skills Matter?
+
+=== SLIDE 3 ===
+2
+Challenges in Traditional Education
+Most students learn concepts but have limited opportunities to apply them in real life. Common challenges include:
+Limited hands-on learning 
+Memorization over understanding 
+Low exposure to emerging technologies 
+Limited development of future skills 
+Minimal parent visibility of student progress 
+Lack of interdisciplinary STEM learning
+
+=== SLIDE 4 ===
+3
+Why Schools Need MRFSLS?
+
+=== SLIDE 5 ===
+4
+Our Vision
+
+=== SLIDE 6 ===
+5
+Introducing MRFSLS
+MAMA Robotics Future Skills Learning System (MRFSLS)
+A structured learning system from LKG to Class XII.
+Unlike short-term robotics courses, MRFSLS provides a progressive learning pathway that develops competencies year after year.
+The system includes:
+Student Learning Guides 
+Teacher Facilitation Guides 
+Learning Passport 
+Project Portfolio 
+Digital Resources 
+Assessments 
+Parent Engagement
+
+=== SLIDE 7 ===
+6
+The 14-Year Learning Journey
+
+=== SLIDE 8 ===
+7
+10 Continuous Learning Pathways
+Every learning pathway progresses continuously from LKG to Class XII, ensuring depth, continuity and mastery instead of isolated topics.
+
+=== SLIDE 9 ===
+8
+Age-Appropriate Technology Progression
+Building Future-Ready Skills Step by Step
+From Curiosity to Innovation
+Each stage builds on the previous one, ensuring a strong foundation and a smooth transition to advanced technologies.
+
+=== SLIDE 10 ===
+9
+Student Learning Guide
+
+=== SLIDE 11 ===
+10
+Beyond the Classroom: Learning That Creates Impact
+Learning doesn't end when the class is over—it continues at home, in the community, and through real-world experiences.
+Unlike traditional classroom learning, MRFSLS encourages every learner to apply knowledge through meaningful projects and maintain a visible record of their growth.
+Students learn anywhere, anytime—not only inside the classroom.
+
+=== SLIDE 12 ===
+11
+Assessment Framework
+
+=== SLIDE 13 ===
+12
+Technology for Humanity
+Technology is meaningful only when it improves lives.
+Every year students solve a real community problem.
+      Home
+          ↓
+     School
+          ↓
+Community
+          ↓
+     Society
+Technology should not only solve technical problems—it should improve people's lives.
+
+=== SLIDE 14 ===
+13
+MRFSLS & CBSE: A Comparative Framework
+MRFSLS is designed to align with CBSE's competency-based approach while extending learning into emerging technologies and continuous skill development.
+TABLE: [['Curriculum Dimension', 'CBSE Skill Education', 'MAMA Robotics Future Skills Learning System (MRFSLS)', 'MRFSLS Coverage'], ['NEP 2020 & NCF-SE Alignment', '✔', '✔ Fully aligned', '⭐⭐⭐⭐⭐'], ['Competency-Based Learning', '✔', '✔ Mission-based, competency-driven progression', '⭐⭐⭐⭐⭐'], ['Experiential & Project-Based Learning', '✔', '✔ Every mission includes hands-on activities and projects', '⭐⭐⭐⭐⭐'], ['Computational Thinking', '✔', '✔ Progressive pathway from patterns to algorithmic thinking', '⭐⭐⭐⭐⭐'], ['Artificial Intelligence', 'AI modules (mainly middle/secondary)', 'AI Awareness → Data → Python → Machine Learning → Computer Vision', '⭐⭐⭐⭐⭐'], ['Coding', 'Scratch / Python (selected grades)', 'Patterns → ScratchJr → Scratch → Arduino → Python → AI', '⭐⭐⭐⭐⭐'], ['Robotics', 'Limited exposure depending on school resources', 'Structured LKG–XII Robotics pathway', '⭐⭐⭐⭐⭐'], ['Electronics & Embedded Systems', 'Basic exposure', 'Electricity → Components → Arduino → Embedded Systems', '⭐⭐⭐⭐⭐'], ['Internet of Things (IoT)', 'Introductory', 'ESP32, Wireless Communication, Smart Systems & IoT Projects', '⭐⭐⭐⭐⭐']]
+
+=== SLIDE 15 ===
+14
+MRFSLS & CBSE: A Comparative Framework
+TABLE: [['Curriculum Dimension', 'CBSE Skill Education', 'MAMA Robotics Future Skills Learning System (MRFSLS)', 'MRFSLS Coverage'], ['3D Design & Digital Fabrication', 'Limited', 'CAD → 3D Printing → Product Prototyping', '⭐⭐⭐⭐⭐'], ['Drone Technology', 'Rarely included', 'Awareness → Safe Flying → Applications → Advanced Systems', '⭐⭐⭐⭐⭐'], ['Engineering Design Process', 'Project-based activities', 'Build → Design → Prototype → Product Development', '⭐⭐⭐⭐⭐'], ['Design Thinking & Innovation', 'Encouraged', 'Embedded across all stages through innovation challenges', '⭐⭐⭐⭐⭐'], ['Entrepreneurship', 'Senior secondary focus', 'Progressive exposure from leadership to startup thinking', '⭐⭐⭐⭐☆'], ['Life Skills & Leadership', 'Integrated in curriculum', 'Responsibility → Teamwork → Leadership → Entrepreneurship', '⭐⭐⭐⭐⭐'], ['Technology for Humanity', 'Service learning encouraged', 'Dedicated pathway with community innovation every year', '⭐⭐⭐⭐⭐'], ['Assessment', 'School-based competency assessment', 'Mission Badges, Learning Passport, Portfolio, Capstone Projects & Growth Dashboard', '⭐⭐⭐⭐⭐'], ['Parent Engagement', 'School dependent', 'Home Missions, Parent Corner, Progress Tracking', '⭐⭐⭐⭐⭐'], ['Curriculum Continuity', 'Subject-wise progression', 'Continuous LKG–Class XII Future Skills Learning System', '⭐⭐⭐⭐⭐']]
+
+=== SLIDE 16 ===
+15
+Why MRFSLS Is Different?
+MRFSLS is not a robotics course—it is a comprehensive Future Skills Learning System.
+
+=== SLIDE 17 ===
+16
+Why Schools Choose MAMA Robotics?
+
+=== SLIDE 18 ===
+17
+Expected Student Outcomes
+
+=== SLIDE 19 ===
+18
+What will a Class XII student be capable of after completing MRFSLS?
+After completing the 14-year MRFSLS journey, every learner graduates with the competencies needed to thrive in higher education, future careers and responsible citizenship.
+
+=== SLIDE 20 ===
+Together, Let's Build the Next
+        Generation of Innovators ……

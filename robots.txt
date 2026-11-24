@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_site-source.html
+
+Sitemap: https://www.mamarobotics.com/sitemap.xml

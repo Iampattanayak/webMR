@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F9FC"/>
+  <circle cx="1040" cy="110" r="300" fill="#1A6DA8" opacity=".07"/>
+  <circle cx="1080" cy="520" r="220" fill="#5D0977" opacity=".06"/>
+  <g transform="translate(610,155)">
+    <text font-family="Georgia,serif" font-size="72" font-weight="700" fill="#5D0977">MAMA ROBOTICS</text>
+    <text y="82" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1A6DA8">Future Skills Learning System</text>
+    <text y="150" font-family="Arial,sans-serif" font-size="30" fill="#27364A">Robotics · AI · Coding · IoT</text>
+    <text y="205" font-family="Arial,sans-serif" font-size="24" fill="#5F6B7A">For schools from LKG to Class XII</text>
+  </g>
+  <rect x="610" y="410" width="470" height="3" rx="1.5" fill="#257045"/>
+  <text x="610" y="465" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#257045">MASTERING ART OF MECHANICS &amp; AUTOMATION</text>
+  <image href="mama-robotics-logo.svg" x="80" y="75" width="480" height="480"/>
+</svg>
